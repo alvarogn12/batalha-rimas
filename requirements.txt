@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+requests
+jinja2
+sqlalchemy
+psycopg2-binary
+python-dotenv

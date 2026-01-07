@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: radial-gradient(circle at top, #2b1055, #000);
+    min-height: 100vh;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+    font-family: "Inter", sans-serif;
+}
+
+.container {
+    width: 100%;
+    max-width: 900px;
+}
+
+/* ===== TÍTULO ===== */
+h1 {
+    font-family: "Orbitron", sans-serif;
+    font-size: 3rem;
+    margin-bottom: 30px;
+    text-shadow: 0 0 15px #9b59ff;
+}
+
+/* ===== BATALHA ===== */
+.battle-box {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+textarea {
+    flex: 1;
+    height: 120px;
+    padding: 15px;
+    border-radius: 12px;
+    border: none;
+    font-size: 1rem;
+    resize: none;
+    background: #0f0f1a;
+    color: #fff;
+    outline: none;
+}
+
+textarea::placeholder {
+    color: #888;
+}
+
+button {
+    background: linear-gradient(135deg, #ff0066, #ff9f1a);
+    color: #000;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 12px;
+    font-family: "Orbitron", sans-serif;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-4px) scale(1.05);
+    box-shadow: 0 0 25px #ff0066;
+}
+
+/* ===== IA ===== */
+.ai-box {
+    margin-bottom: 35px;
+}
+
+.ai-box h2 {
+    font-family: "Orbitron", sans-serif;
+    margin-bottom: 10px;
+    color: #00fff0;
+}
+
+.ai-speech {
+    background: linear-gradient(145deg, #0c0c1e, #14142f);
+    padding: 25px;
+    border-radius: 15px;
+    border-left: 5px solid #00fff0;
+    box-shadow: 0 0 20px rgba(0, 255, 240, 0.3);
+}
+
+#aiLyrics {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    font-style: italic;
+    color: #eaeaff;
+}
+
+/* ===== RANKING ===== */
+.ranking-box h2 {
+    font-family: "Orbitron", sans-serif;
+    margin-bottom: 10px;
+    color: #ffdd59;
+}
+
+.ranking-box ul {
+    list-style: none;
+}
+
+.ranking-box li {
+    display: flex;
+    justify-content: space-between;
+    background: linear-gradient(135deg, #1e1e3f, #2b2b5f);
+    padding: 14px 20px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    font-weight: 600;
+    box-shadow: 0 0 15px rgba(255, 221, 89, 0.25);
+}
+
+/* ===== RESPONSIVO ===== */
+@media (max-width: 768px) {
+    .battle-box {
+        flex-direction: column;
+    }
+
+    h1 {
+        font-size: 2.2rem;
+    }
+}
